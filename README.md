@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="112" alt="Nexus Orbit N icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Nexus Online: The browser client for the Nexus ecosystem · Astro on Cloudflare Workers">
+</picture>
 
 # Nexus Online
 
+[![Live](https://img.shields.io/badge/live-nexus.liamjc.dev-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](https://nexus.liamjc.dev) [![Astro](https://img.shields.io/badge/Astro-7-0B1430?style=flat-square&logo=astro&logoColor=C9ADFF&labelColor=070C18)](https://astro.build) [![Workers](https://img.shields.io/badge/Cloudflare-Workers%20%C2%B7%20Access-0B1430?style=flat-square&logo=cloudflareworkers&logoColor=F38020&labelColor=070C18)](DEPLOY.md) [![Tests](https://img.shields.io/badge/security%20tests-13-0B1430?style=flat-square&logo=nodedotjs&logoColor=7CE8CA&labelColor=070C18)](worker/worker.test.mjs)
+
 **The browser client for the Nexus ecosystem.**<br>
 A public landing page, the Nexus docs and an owner-only web app, served by one Cloudflare Worker.
-
-[![Live](https://img.shields.io/badge/live-nexus.liamjc.dev-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](https://nexus.liamjc.dev)
-[![Astro](https://img.shields.io/badge/Astro-7-0B1430?style=flat-square&logo=astro&logoColor=C9ADFF&labelColor=070C18)](https://astro.build)
-[![Workers](https://img.shields.io/badge/Cloudflare-Workers%20%C2%B7%20Access-0B1430?style=flat-square&logo=cloudflareworkers&logoColor=F38020&labelColor=070C18)](DEPLOY.md)
-[![Tests](https://img.shields.io/badge/security%20tests-13-0B1430?style=flat-square&logo=nodedotjs&logoColor=7CE8CA&labelColor=070C18)](worker/worker.test.mjs)
 
 [**nexus.liamjc.dev**](https://nexus.liamjc.dev) ·
 [Docs](https://nexus.liamjc.dev/docs/) ·
@@ -21,6 +22,19 @@ A public landing page, the Nexus docs and an owner-only web app, served by one C
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Nexus Online at a glance: 3 surfaces; 13 security tests; 1 Cloudflare Worker; Access owner-only app.">
+</picture>
+
+- **3 surfaces:** a public landing page, public docs and an owner-only web app.
+- **13 security tests** cover the Worker.
+- **1 Cloudflare Worker** serves everything.
+- **Owner-only app:** `/app` sits behind Cloudflare Access.
 
 ## What's in it
 
