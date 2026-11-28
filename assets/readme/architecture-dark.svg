@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="A browser signs in through Cloudflare Access, then reaches the nexus-online Worker, which checks the token and an allowlist. It goes through Workers VPC to the Nexus gateway on Debian, which checks the token and permissions, then reaches NexusAI on the PS5 and the agent orchestrator.">
+<title>How Nexus Online reaches your home lab</title>
+<rect width="1200" height="420" rx="14" fill="#0b1430"/>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="14" fill="none" stroke="#1d3566"/>
+<circle cx="48" cy="47" r="6" fill="#9cbcff"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="64" y="52" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#8fa0c8">NEXUS ONLINE · REQUEST PATH</text>
+<path id="e0" d="M270 135 L330 135" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e1" d="M560 135 L620 135" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e2" d="M850 135 L910 135" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e3" d="M1025 170 L1025 250" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e4" d="M910 285 L880 285 L880 240 L850 240" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<path id="e5" d="M910 285 L880 285 L880 340 L850 340" fill="none" stroke="#9cbcff" stroke-width="2" stroke-opacity="0.45"/>
+<rect x="40" y="100" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="155.0" y="140" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Browser</text>
+<rect x="330" y="100" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="445.0" y="132" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Cloudflare Access</text>
+<text x="445.0" y="151" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">owner sign-in</text>
+<rect x="620" y="100" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="735.0" y="132" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">nexus-online Worker</text>
+<text x="735.0" y="151" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">token check · allowlist</text>
+<rect x="910" y="100" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="1025.0" y="140" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Workers VPC</text>
+<rect x="910" y="250" width="230" height="70" rx="10" fill="#111d40" stroke="#9cbcff" stroke-width="2"/>
+<text x="1025.0" y="282" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Nexus gateway on Debian</text>
+<text x="1025.0" y="301" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">token check · permissions</text>
+<rect x="620" y="205" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="735.0" y="237" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">NexusAI</text>
+<text x="735.0" y="256" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#8fa0c8">on the PS5</text>
+<rect x="620" y="305" width="230" height="70" rx="10" fill="#111d40" stroke="#1d3566" stroke-width="1.5"/>
+<text x="735.0" y="345" text-anchor="middle" font-family="Segoe UI Variable Display, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9edf7">Agent orchestrator</text>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e0"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e1"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e2"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e3"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e4"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.00s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+<circle r="4.5" fill="#9cbcff"><animateMotion dur="1.6s" begin="0.80s" repeatCount="indefinite" rotate="0"><mpath href="#e5"/></animateMotion></circle>
+</svg>
