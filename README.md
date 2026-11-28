@@ -99,15 +99,11 @@ started with `NEXUS_DSH_IMAGE`, such a run fails with "DeepSeek Harness engine i
 
 ## How it is secured
 
-```mermaid
-flowchart LR
-    B["Browser"] --> A["Cloudflare Access<br/>owner sign-in"]
-    A --> W["nexus-online Worker<br/>token check · allowlist"]
-    W --> V["Workers VPC"]
-    V --> G["Nexus gateway on Debian<br/>token check · permissions"]
-    G --> N["NexusAI on the PS5"]
-    G --> O["Agent orchestrator"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
+  <img src="assets/readme/architecture-light.svg" alt="A browser signs in through Cloudflare Access, then reaches the nexus-online Worker, which checks the token and an allowlist. It goes through Workers VPC to the Nexus gateway on Debian, which checks the token and permissions, then reaches NexusAI on the PS5 and the agent orchestrator.">
+</picture>
 
 | Layer | What it does | Where |
 |---|---|---|
